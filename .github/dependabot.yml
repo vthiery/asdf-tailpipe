@@ -4,3 +4,9 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+    # Conventional-commit titles, required by the semantic-pr check.
+    commit-message:
+      prefix: "ci"
+    # Let new releases age before they are proposed (and auto-merged).
+    cooldown:
+      default-days: 7
